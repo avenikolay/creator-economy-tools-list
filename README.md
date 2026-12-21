@@ -100,6 +100,7 @@ Other AI video tools:
 | AspireIQ | Influencer marketing platform |
 | Creator.co | Connects creators with brands |
 | Podcorn | Podcast sponsorship marketplace |
+| [B2B Influencers](https://b2binfluencer.marketing/brands/) | Check which newsletters, podcasts and creators a brand has sponsored |
 
 ---
 
