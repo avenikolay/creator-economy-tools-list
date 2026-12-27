@@ -64,6 +64,7 @@ Other AI video tools:
 | Later | Instagram-first, also YouTube/TikTok | Free / Paid |
 | Hootsuite | Enterprise multi-platform | $99/mo+ |
 | Metricool | All major platforms | Free / Paid |
+| [Sofia](https://www.sofia-post.com/en) | Social publishing via WhatsApp | Free (4 posts/network/month) / Paid |
 | Buzzsprout | Podcast distribution | $12/mo |
 | Anchor (Spotify) | Podcast hosting and distribution | Free |
 
